@@ -1,0 +1,30 @@
+// test case
+
+List
+->
+57
+57
+55
+57
+76
+78
+57
+45
+43
+78
+43
+76
+43
+78
+57
+45
+57
+76
+43
+43
+76
+
+
+-> 76, 57, 43 multiplied together
+-> 186276 is the product of
+What do you get if you multiply together the three IDs which appear most often?
