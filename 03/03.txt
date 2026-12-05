@@ -1,0 +1,8 @@
+petrichor RISK OF RAIN
+
+
+
+I think we go out and down
+Make a ds that reads it like a 2d array
+coords system with a 2d list probably [0][0]
+get four coords, if any coords fall outside square size continue

@@ -1,0 +1,2 @@
+Felt like I was close and then drifted off course. Feel like I need to refactor with slicing like getLongestDist in p2
+get it better next time, will come back and clean up as an improvement exercise later
