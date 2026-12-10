@@ -85,8 +85,9 @@ def getSmallest(li):
 
 # return a [0-d][0-w]
 def getAllSearches(w, d):
-    [[x, y] for x, y in range()]
-    return 
+    # it just works
+    # TODO: remove redundant searches, if any? Hard time visualizing
+    return [x for y in [zip([x] * d, range(0, d)) for x in range(1, w)] for x in y]
 
 
 class Cell:
@@ -138,18 +139,32 @@ class Map:
     # P2 CHANGE TO ALLOW FOR ROTATED
     def getSquares(self):
         squareCount = 0
-        for i in range(len(self.bitmap)):
-            for j in range(len(self.bitmap[i])):
+        self.print()
+        bmapHeight = len(self.bitmap)
+        bmapWidth = len(self.bitmap[0])
+        assert len(self.bitmap[0]) == len(self.bitmap[1]) # ad infinitum but no one has time to write that loop
+        for i in range(bmapHeight):
+            for j in range(bmapWidth):
                 cell = self.bitmap[i][j]
                 if cell.val:
                     # check all available distances
                     leftRoom, rightRoom, downRoom = self.cellValidDistances(i, j)
-                    print(f"COORDS::[{i}, {j}] [LEFT: {leftRoom}, RIGHT {rightRoom}], DOWN {downRoom}")
+                    #print(f"COORDS::[{i}, {j}] [LEFT: {leftRoom}, RIGHT {rightRoom}, DOWN {downRoom}]")
                     # GENERATE ENUMBERABLE OF ALL WALKABLE SQUARES
-                    for squareSize in getEnumerable(leftRoom, rightRoom, downRoom):
-                        isSquare = self.bitmap[i+squareSize][j].val and \
-                        self.bitmap[i][j+squareSize].val and \
-                        self.bitmap[i+squareSize][j+squareSize].val
+                    # print(getAllSearches(rightRoom, downRoom)) # DEBUG
+                    for squareSize in getAllSearches(rightRoom, downRoom):
+                        #print(squareSize)
+                        rightSteps, downSteps = squareSize
+
+                        # TOO BIG CHECKS
+                        if i + downSteps + rightSteps >= bmapHeight or \
+                            j + rightSteps > bmapWidth or \
+                            j - downSteps < 0:
+                            continue
+
+                        isSquare = self.bitmap[i+downSteps][j+rightSteps].val and \
+                        self.bitmap[i+downSteps+rightSteps][j+rightSteps-downSteps].val and \
+                        self.bitmap[i+rightSteps][j-downSteps].val
                         if isSquare:
                             squareCount += 1
 

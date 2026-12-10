@@ -1,0 +1,9 @@
+okay I know I need to traverse the ds
+and I need a list of possible issues
+
+I've actually had to go read code from syl-rnb-calc on how it zips all those possible positions, it's a similar idea here
+
+volunteering/bears game/date with husband taking up some of my time to be working on this so I'm going to build this out and not just a) talk about it or b) copy existing 
+
+12/9/26
+came back wednesday and managed to clean this up and nail it. LFG
