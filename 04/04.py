@@ -146,7 +146,7 @@ def getMinimumCountForRow(row):
         #print(allPerms)
         for perm in allPerms:
             if checkEquality(getFullStr(perm, len(row)), row):
-                print("FOUND: ", perm)
+                print(f"FOUND: {perm} SOLVES {row}")
                 return i
     return 1
     

@@ -10,3 +10,8 @@ function to get sum of minimums
 // 12/11/2026
 I'll never save christmas. It's too late.
 7222 is too few. COnfounding. We passed all the tests
+
+TOMORROW: It's not supposed to loop like that. Well, it is supposed to loop
+FOUND: oy SOLVES o??yo
+is incorrect because oyoyo -> _y_ loops around and it doesn't work
+does it loop? idk
