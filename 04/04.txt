@@ -6,3 +6,7 @@ patterns repeat until they reach the length
 
 function to get minimum for each row
 function to get sum of minimums
+
+// 12/11/2026
+I'll never save christmas. It's too late.
+7222 is too few. COnfounding. We passed all the tests
